@@ -142,3 +142,7 @@ tests/test_smoke.py     数值梯度校验（10 项）
 - GitHub: https://github.com/doujiaozh/world_class_model
 - v1.0 Release（自研微模型权重 int8 4.6MB）:
   https://github.com/doujiaozh/world_class_model/releases/tag/v1.0.0
+
+## License
+
+Released under the MIT license. See LICENSE for details.

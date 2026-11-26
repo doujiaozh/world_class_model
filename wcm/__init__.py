@@ -7,12 +7,20 @@
 - data:      语料加载与批处理
 - quantize:  int8 对称量化导出（权重文件 < 100MB 的关键）
 """
+
 from .config import Config, PRESETS, get_config, count_params
 from .model import init_params, forward, backward, forward_step, generate
 from .tokenizer import BPETokenizer
 
 __all__ = [
-    "Config", "PRESETS", "get_config", "count_params",
-    "init_params", "forward", "backward", "forward_step", "generate",
+    "Config",
+    "PRESETS",
+    "get_config",
+    "count_params",
+    "init_params",
+    "forward",
+    "backward",
+    "forward_step",
+    "generate",
     "BPETokenizer",
 ]
